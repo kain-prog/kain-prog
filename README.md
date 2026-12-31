@@ -57,8 +57,7 @@
 ###
 
 <div data-importer="stats" align="left">
-  <img src="./profile/stats.svg" height="150" alt="stats graph" />
-  <img src="./profile/languages.svg" height="150" alt="languages graph" />
+  <img src="./profile/metrics.svg" alt="GitHub Metrics" />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=kain-prog&radius=16&theme=chartreuse-dark&area=true" height="300" alt="activity-graph graph" />
 </div>
 
