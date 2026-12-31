@@ -57,7 +57,10 @@
 ###
 
 <div data-importer="stats" align="left">
-  <img src="./profile/metrics.svg" alt="GitHub Metrics" />
+  <img src="https://streak-stats.demolab.com?user=kain-prog&theme=chartreuse-dark&hide_border=false" height="150" alt="streak stats" />
+  <br/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=kain-prog&show_icons=true&theme=chartreuse-dark&hide_border=false" height="150" alt="stats graph" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=kain-prog&layout=compact&langs_count=5&theme=chartreuse-dark&hide_border=false" height="150" alt="languages graph" />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=kain-prog&radius=16&theme=chartreuse-dark&area=true" height="300" alt="activity-graph graph" />
 </div>
 
